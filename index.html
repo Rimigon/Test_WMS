@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WMS А2 — Товары</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+          <rect
+            x="4"
+            y="3"
+            width="16"
+            height="18"
+            rx="1.5"
+            stroke="#f2a900"
+            stroke-width="1.5"
+          />
+          <path
+            d="M9 8h6M9 12h6M9 16h4"
+            stroke="#f2a900"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+        <div>
+          <div class="title">WMS А2</div>
+          <div class="sub">Складской учёт</div>
+        </div>
+      </div>
+      <!-- штрих-код-маркер -->
+      <div class="barcode" aria-hidden="true"></div>
+      <div class="nav">
+        <div class="section active">Товары</div>
+        <div class="section idle">Поставки</div>
+        <div class="section idle">Заказы</div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="toolbar">
+        <div class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle
+              cx="11"
+              cy="11"
+              r="7"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <path
+              d="m20 20-3-3"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <input
+            type="text"
+            id="search"
+            placeholder="Поиск по товару или SKU"
+            autocomplete="off"
+          />
+        </div>
+        <div class="filter">
+          <select id="filter"></select>
+        </div>
+        <div class="count" id="count"></div>
+      </div>
+
+      <div class="table-wrap" id="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Товар</th>
+              <th>Ячейка</th>
+              <th>Статус</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+        <div class="empty" id="empty" style="display: none">
+          Ничего не найдено
+        </div>
+      </div>
+    </main>
+
+    <div class="modal-veil" id="veil">
+      <div class="card" id="card"></div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
